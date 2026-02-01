@@ -2,4 +2,4 @@
 Day 18 completed
 
 ## Dots Painting using Turtle
-[Painting](Painting.png)
+![Painting](Painting.png)
